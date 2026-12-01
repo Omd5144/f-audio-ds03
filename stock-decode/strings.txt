@@ -1,0 +1,623 @@
+      0 FCFB
+    36b F!x9
+    370 (yz(
+    42f        
+    43c """""""
+    449 """""""
+    481 PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPSPPPPPPPSPPP
+    4c6 PPSPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+    5a9 ?       
+    5b6 """""""
+    5c2        
+    5ce """""""
+    691 CBCXC
+    71a ! AN0R
+    734 @	pG
+    739  pG0
+    763 h#JA
+    79e 9`(`
+    7a5 Dh`O
+    7e4 3` Fp
+    80e ! AN0R
+    841 J  h
+    84a !M!I(h
+    865 h)i@
+    88e 	a F
+    8d2 ! AN0R
+    9f8 8hXE
+    a2c @	(@
+    b01 $XFO
+    be0 *@0hXE
+    c4b 20FYF
+    c7d c0FYF
+    c93 QFFO
+    cba 6I6KM
+    cc1 $XFO
+    db2 @	pG
+    dc9 pAqBq
+    e08 >QIE>
+    e12 BaQIF!AEK1
+    e21 'EEE9<JII0
+    e30 6III6
+    e40 III6>AAA"
+    e53 >AIIz
+    e5d  @A?
+    e68 @@@@
+    e7e )FFIII1
+    e8a ?@@@?
+    e9a IIIA
+    ea3 >AAA>c
+    eac c>AQ!^
+    eb7 aQIEC-
+    ef6 #P<h
+    f29 J  p
+    f7b `H`pGh
+    f9a ! pG
+   10e3  pG@i
+   1159  (p(F
+   11b0 &p(x
+   11dc  Fd)(
+   125b uA}A
+   1262 AupG
+   1280 d! F
+   13e3   up
+   141f  !FK
+   14ae 0p0F
+   14be 0pEF0FNF
+   1540 !rap
+   1565 %(Fp
+   1613 u`}@
+   1681 u`}@
+   16a7 % Fo
+   16cf u`}@
+   171c `HG0
+   1761 u`}@
+   176a MI "
+   17ab u`}@
+   17c7 u`}@
+   180c d d%
+   1814  Fd!
+   1821 &`}@
+   1865 ub}B
+   198e arax9
+   19fb  `q y
+   1a64 TlQn
+   1a69 hPhViO
+   1b42 mHHD(`lHHDh`
+   1c1c 6HHD(`6HHDh`
+   1d19  .O"h`q
+   1d22 *KS`*K
+   1d4f G(!!q@
+   1d62 H  qG! F
+   1d6b G FA!
+   1d71 G FM!
+   1d77 G FE!
+   1d82 d  qL! F
+   1d8b G FO!
+   1d91 G FC!
+   1d97 G:FK%
+   1daa p  qI!I% F
+   1dba :F>%v  q F)F
+   1e71 G\L h
+   1e95 GUL h
+   1ea2  FRN
+   1f13 G 	@
+   1f30 ?@@@?
+   1f4f IIIA
+   1f5b III6
+   1f60 >AAA>
+   1f66 >AAA>
+   1f7e >AAA>
+   1f8b IIIA
+   1f90 >AAA"
+   1f96 >AAA>
+   1fa9 IIIA
+   1fae >AAA"
+   1fc6 >AAA>
+   1fd8 >AAA"
+   25f6 (FAFGF"F
+   2602 SFZF
+   261c OF"F
+   262b 	NA 
+   2636 HF1F*FCF
+   26ab FpG0
+   26f5 @pG *
+   2703 !pG!
+   2715 FpG-
+   2830 @F!F
+   2881 FPFYF
+   28c6 2F+F
+   28d4 @F!F
+   2920 QA2F+F
+   296c Bus Fault_Handler
+   299b FpG@
+   29c1 D@Bd
+   29d5 CRBc
+   2bbd `pG 
+   2c0a SFZF
+   2c27 FPFYFBF
+   2c3a  F9F
+   2c49 v,C7C
+   30df qHCO
+   30fd 1HCO
+   311b aHCO
+   3173 qHCO
+   319f 1HCO
+   31c1 1HCO
+   3a40 jFS`H
+   3a9e iFK`H
+   3ac6 jFS`H
+   3af2 jFS`H
+   3b1e jFS`H
+   3b4a jFS`H
+   3b76 jFS`H
+   423a "&+27<A_fmrw|
+   424b FJOT
+   468f !HC	
+   46cb !HC	
+   493d !HC	
+   4c8d '''''''
+   5283 0H`	
+   5707 |J|O
+   584a zqHC
+   5864 K!HC
+   6f6e HzHs
+   6f74 HyHr
+   6f7a HxHq
+   7a26 	}kF
+   7a5c I}kF
+   7d08 4#ZC	
+   8609 zIz@
+   8643 {@{ !
+   8956 @	8@O
+   898d FSH8
+   89b2 |BHD
+   89c4 =F@h
+   89d3 OpF;DaD
+   89f3 	|*?
+   8b2e 0F)F#F
+   8b7c NMI_Handler
+   9169 1HCO
+   91bf 1HCO
+   91f7 1HCO
+   92cd 1HCO
+   9e0c Usage Fault_Handler
+   a003 @J	N
+   a033 @J	N
+   a063 @J	N
+   a093 @J	N
+   a0c3 @J	N
+   a0fb @J	N
+   a133 @J	N
+   a16b @J	N
+   a1a3 @J	N
+   a1d3 @J	N
+   a203 @J	N
+   a233 @J	N
+   a263 @J	N
+   aabf qHCO
+   b363 tAyA
+   b36d !Asj!
+   b519 !ApAyA
+   b52d !Asj!
+   c74b x0(L
+   c754 @xx(
+   c75e @xX(B
+   c9ae 20P#
+   cd55 !BcH
+   e2e1 !(Fnj
+   e2ec (F!F
+   e2fa ah(F
+   e3be ip!h
+   e410 Error = %d
+   e420 HFSR(0xE000ED2C) = 0x%x
+   e43c DFSR(0xE000ED30) = 0x%x
+   e458 MMFAR(0xE000ED34) = 0x%x
+   e474 AFSR(0xE000ED3C) = 0x%x
+   e490 Thread = 0x%x,%s
+   e816 	 Hp
+   eba8  rar
+   ed80 hF(`
+   edac System IDLE
+   f14c jFP`H
+   f1b0 jFQ`H
+   f1dc jFQ`H
+   f23a iFK`H
+   f286 jFS`H
+   f2c6 jFS`H
+   f2ea jFS`H
+   f30c iFK`H
+   f388 jFS`H
+   f3ac jFS`H
+   f3d0 jFS`H
+   f3f4 jFS`H
+   f418 jFS`H
+   f43c jFS`H
+   f50c jFS`H
+   f55b `jFS`H
+   f580 jFS`H
+   f5e0 jFS`H
+   f604 jFS`H
+   f628 jFS`H
+   fa9c  !	"
+  1097e  4HWf
+  10e4c Ah	h
+  12295  Hp	
+  12842 @x$(A
+  12a82 $G+29@
+  13590 $!Qp
+  136d4 $ Hp
+  13fe4 $ Hp!
+  14bf0 B`Ih
+  14fa3 X@#c
+  1580c @x	(@
+  15867 x@x@
+  165e2 $;+29:
+  16dd3 	&p@
+  16e29 pfpO
+  16e31 M)h |
+  16e53  `tO
+  16ed6 $?-h
+  16efb 	 z(
+  16f47 I`j	h
+  16f63  `q F
+  16f6f 	`z(
+  16fd9 s@! F
+  17003   q F
+  17084 "j+h
+  170aa `i)h
+  170d4 `j)h
+  170df   qO
+  170f7  `qO
+  17109 i)hO
+  1711a  F@!
+  1727b " FAF
+  17561 !Ar@
+  1767d 7@X(`
+  176e9 " F9F
+  17782  F)F
+  177b8 ?h-h
+  17842 l	ni
+  1787d 0bE	h
+  1788c )aja
+  1792f "(F!F
+  179f5 j1F*F#F
+  17a6e 0hAh
+  17b5d "(F!F
+  17ca3 F@}@
+  17cbf j"bQ
+  17cc7 jTbQ
+  17dc9 F	jQ
+  17e14 pGKh
+  17e24 CbH`pG
+  17e3c XbBb
+  17e4c pGH`
+  17e51 !AbpG
+  17e72 BjJ`
+  17e8c AjQb
+  17ea1 !AbpG
+  17f0c `jH`
+  17f28 ajAb
+  17f39  `b`}@
+  17f57 j"bQ
+  17f5f jTbQ
+  17f7d hdbA
+  17f8d B(h@
+  17fc0 thread timeout list why repeat [%s]
+  17fe8 thread %s why same ?
+  18000 thread [%s] is no found in timeout list! why?
+  180c3 . b`b8b
+  18116 B}y}
+  1811e Gbh`
+  18140 xbAb
+  181a8 `jH`J
+  181c8 ajAb
+  18211 bHbF
+  18245  `b"ieuB
+  1825c `bT`
+  18284 Dbcb
+  182a7 !!babV
+  182be 	j!bV
+  182c6 	jLbV
+  182ea  @>h
+  18334 	hI}
+  1834c B}I}
+  183c9 p	h@
+  18467 p	h@
+  1857f 00`@
+  185f9 p	h@
+  18811   u k
+  188d3   u F
+  18985  pGo
+  18a55 a Fp
+  18b0e !i F
+  18cd9 a Fp
+  18dbd h@}pG
+  18f19 !@JI
+  18f2c 2F;F@FIF
+  18f3b F2F;F
+  18f64 BFKF
+  18f72 BFKF
+  18f91 "%K F1F
+  1905c 0x*(
+  1909e 0x.(
+  190d2 0xl(
+  19110 0xf(
+  191fa !F8F
+  19222 [F!F8F
+  19368 SF`F
+  193ba [F!F
+  193e2 [F!F
+  193f2 0 ZF
+  1942c 0123456789abcdef
+  19440 0123456789ABCDEF
+  1958e Q\0)
+  19666 [F!F
+  19686 [F!F
+  196ae 0 ZF
+  196c6 . ZF
+  196f2 [F!F
+  1971a 9F  
+  19748 AF8F
+  198ed G	/]
+  1995f pA!Ap
+  199b6 BT$NH60
+  199d2 15[mH
+  19a27 0JapG	J
+  19f7d M h(` 
+  19f9a ! A56V
+  1a55d ~?|?|
+  1ab4b o H H
+  1ac0d 	 	 
+  1ae7d 	(	,
+  1af4b 3t&$$d.
+  1b34b O h 8 
+  1b7d0 ------@
+  1b8fb 0xx0
+  1b900 `XLC@@AG
+  1b916 @@@@ 
+  1b923 @@@@ 0
+  1b938 @@@@` 
+  1b98d ` F)F2F;F
+  1b9b4 A56V
+  1b9c8 VOL RANGE
+  1ba27 lpHP
+  1bb12 c|w{
+  1bb6d 9JLX
+  1bb9c ~=d]
+  1bc12 ../../Device/MIMXRT1052/drivers/fsl_clock.c
+  1bc3e !bypassXtalOsc
+  1bc4d clockSourceName != kCLOCK_NoneName
+  1bc70 false
+  1bc76 instance < ARRAY_SIZE(s_lpuartBases)
+  1bc9b index <= 6UL
+  1bca8 ../../Device/MIMXRT1052/drivers/fsl_lpuart.c
+  1bcd5 NULL != config
+  1bce4 ../../Device/MIMXRT1052/drivers/fsl_clock.h
+  1bd10 (uint8_t)FSL_FEATURE_LPUART_FIFO_SIZEn(base) > config->rxFifoWatermark
+  1bd57 (uint8_t)FSL_FEATURE_LPUART_FIFO_SIZEn(base) > config->txFifoWatermark
+  1bd9e 0U < config->baudRate_Bps
+  1bdb8 instance < ARRAY_SIZE(s_flexspiBases)
+  1bdde src != NULL
+  1bdea index < 64U
+  1bdf6 ../../Device/MIMXRT1052/drivers/fsl_flexspi.c
+  1be24 instance < ARRAY_SIZE(kLpi2cBases)
+  1be47 sourceClock_Hz > 0U
+  1be5b ../../Device/MIMXRT1052/drivers/fsl_lpi2c.c
+  1be87 NULL != txBuff
+  1be96 next (%s) == current thread! why?
+  1beba next_run_thread is null! why?
+  1beda thread (%s) already in readylist!why?
+  1bf02 insert_thread_to_timeout_list : check %s
+  1bf2d prio %d is null list
+  1bf44 thread %s already in tiimeout list
+  1bf69 CFSR(0xE000ED28) = 0x%x
+  1bf83 BFAR(0xE000ED38) = 0x%x
+  1bf9f R0-3 = 0x%x,0x%x,0x%x,0x%x
+  1bfbc R12,lr,pc,psr = 0x%x,0x%x,0x%x,0x%x
+  1bfe2 rx update command!
+  1bff7 USB-ADC main thread start!
+  1c014 now enter usb update
+  1c02b MainTaskApplication
+  1c03f ***assertion failed : %s, file : %s , line: %d
+  1c070 MIMXRT1052 cpu start
+  1c087 cpu freq = %d MHz
+  1c09b busyShift <= CCM_NO_BUSY_WAIT
+  1c0b9 usb process exit
+  1c0cc usb process start
+  1c0e0 USB ADC data process
+  1c0f5 audio codec i2c read error!
+  1c113 CODEC:ESS9018Q2C
+  1c126 CODEC:ESS9118EC
+  1c138 CODEC:ESS9028Q2M
+  1c14b CODEC:ESS9038Q2M
+  1c15e CODEC:ESS9039Q2M
+  1c171 CODEC:ES9038PRO
+  1c183 CODEC:ESS9039PRO
+  1c196 CODEC:ES9218P
+  1c1a6 ESS reg 64 = 0x%X
+  1c1ba set vol = %d
+  1c1c9 sample rate %d => PLL %d
+  1c1e4 menu press
+  1c1f1 AMP Gain       
+  1c201 DAC Filter     
+  1c211 LCD Contrast   
+  1c221 Channel Remap  
+  1c231 LCD off timer  
+  1c241 Disp Direction 
+  1c251 DSD512
+  1c258 DSD64
+  1c25e DSD256
+  1c265 DSD128
+  1c26c 30 sec
+  1c273 60 sec
+  1c27a 15 sec
+  1c281 Vol %d
+  1c288 lcd disp thread
+  1c298 reserved
+  1c2a1 enable
+  1c2a8 disable
+  1c2b0 l-phase fast roll-off
+  1c2c6 cm-phase fast roll-off
+  1c2dd apodize fast roll-off
+  1c2f3 l-phase slow roll-off
+  1c309 m-phase slow roll-off
+  1c31f high
+  1c324 normal
+  1c32b Host adjust vol
+  1c33b volume key ctrl
+  1c34b hp key ctrl
+  1c357 always on
+  1c361 rotation
+  1c36a brick wall filter
+  1c380 PCM %d Khz
+  1c38b PCM %d.%d Khz
+  1c399 0x%x check EPPRIME!
+  1c3af usb need resume!
+  1c3c2 command stall!
+  1c3d3 usb do close
+  1c3e2 Setup = 0x%x,0x%x,0x%x,0x%x,0x%x(RequestType,bRequest,wValue,wIndex,wLength
+  1c430 I2C Driver
+  1c43b ADC1 config playback no alt found!
+  1c45f ADC2 config playback no alt found!
+  1c483 ADC1 playback sample rate error!
+  1c4a5 ADC2 playback sample rate error!
+  1c4c7 adc buffer too small (%d,%d)!
+  1c4e7 detect vdfu request ...
+  1c501 HID Set Idle = %d
+  1c515 USB ADC max sample rate = %d
+  1c534 audio DMA Stop
+  1c545 audio dma start = %d,0x%x,0x%x,0x%x
+  1c56b audio clk = %d => %d
+  1c582 flex io init = %d,%d,%d,%d
+  1c59f write 0x%X => (0x%-8X)
+  1c5b8 I2C(%d) Dev[0x%x] Write 0x%x to Reg[0x%x] Byte = (%d)
+  1c5f0 I2C(%d) Dev[0x%x] Read Reg[0x%x] Byte = 0x%x(%d)
+  1c623 unkonw read buf = %s
+  1c63a 0x%X,
+  1c640 readmem32
+  1c64a writemem32
+  1c655 0x%-8X:
+  1c65d Debug UART Thread
+  1c66f i2c_read_byte
+  1c67d i2c_write_byte
+  1c68c user_key
+  1c695 OCOTP is Busy!
+  1c963 3=$3=$3=$3=$3=$3=$3=$3=$
+  1c98e S\CT
+  1c9c5 JS>d
+  1c9cc `I F
+  1c9de QI F
+  1c9e8 OIPJ
+  1c9f6 0z@IAJ
+  1ca08 NI F
+  1ca1e EI F
+  1ca28 CIDJ
+  1ca3c 3I F
+  1ca54 0I F
+  1ca60 .J/I
+  1ca66 *I F
+  1cae6  FM!
+  1cb69 ](F"F
+  1cb9b ;[[;
+  1cc2f p F)FH
+  1ccb0 @FIF
+  1cccf 'OED
+  1cced # hah
+  1cd32 ``&`
+  1cd3c vF 4
+  1d072 APPF!F
+  1d0c6 # @F
+  1d138 PF)F
+  1d1a6 PF9F
+  1d1ae PF9F
+  1d29d  	I&@
+  1d2eb GLMMI(hB
+  1d337 G FJ
+  1d34b G8F!FJ
+  1d35e 8F!F
+  1d376  FIFO
+  1d390 %I&M
+  1d395 h,`o`
+  1d493 !AbpG
+  1d5a9 x"FA
+  1d5af ((F(
+  1d5c4 9x`{
+  1d5da iIgJ
+  1d5ea @F!F
+  1d5f6 8z^I]J
+  1d63a 9F"F
+  1d6a8 5I@F
+  1d6b8 2I@F
+  1d6c2 "|#}
+  1d7d9 @%h+T y
+  1d838 QU1F
+  1d842 q] F
+  1d850  F0!
+  1d8b2  F !
+  1d8c4 zw F
+  1d8d8  F.!
+  1d8ec  FK!
+  1d8fa  F)F
+  1d9b6  q F
+  1d9ce (F-!
+  1d9d6 dB(F!F
+  1d9fe P! F2F
+  1da10 C! F2F
+  1da22 M! F2F
+  1da2c 4  q
+  1da5a .!9T
+  1da66 019T
+  1da73 7 F2F
+  1daaf 0	*b
+  1dacb ),F8
+  1dadb )!F8
+  1db06 ,F%F
+  1dc8c pG F
+  1dcb4 pGFACTORY RESET
+  1dcc8 RATE
+  1dccd  NO PCM VU
+  1dcd8  B5 
+  1dcdd RESET PRESS C
+  1dcec DS03 V9.76 SYNC AUDIO MENU
+  1dd09 MENU V9.76
+  1dd18 PEQ OFF
+  1dd23 ROTATE 
+  1dd2b SLEEP 
+  1dd32 MAX VOL 
+  1dd40 BRIGHT 
+  1dd4c FILTER F
+  1dd59 LOCK
+  1dd5e RESET DONE
+  1dd69 GAME ON
+  1dd75 UNLOCK
+  1dd7c NO SIGNAL
+  1dd88 CONFIRM RESET
+  1dd9b  -.>0123456789ABCDFGHJKLMNPRSTUVWEIOXQYZ
+  1ddc4 TRACK 
+  1ddcb PAGE 
+  1ddd8 USB READY
+  1dde5 KEY 
+  1ddea GAME OFF
+  1ddfb VOL 
+  1de07 ----
+  1de0e [Ofm}
+  1de70 EQ FLAT
+  1de78 EQ BASS
+  1de80 EQ LOW+
+  1de88 EQ VOX
+  1de90 EQ POP
+  1de98 EQ ROCK
+  1dea0 EQ JAZZ
+  1dea8 EQ CLAS
+  1deb0 EQ HIGH
+  1deb8 EQ SOFT
+  1df36 3F$.
+  1df59 ;2F@*
+  1dfa4 DAC FILTER F
+  1dfb1 KEY TRACK 
+  1dfbc VOL KEY MODE 
+  1dfca OLED ROTATE 
+  1dfd7 OLED SLEEP 
+  1dfe3 GAME MODE OFF
+  1dff1 GAME MODE ON
